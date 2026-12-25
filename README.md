@@ -1,36 +1,41 @@
-# Android Calendar App
-This Android Calendar app project utilizes the CalendarView library by kizitonwose to create a customizable calendar interface. The app allows users to view a range of months, add events, and interact with specific days on the calendar.
+# My Calendar
 
-## Features
-- Display a range of months in the calendar
-- Navigate between months
-- Customize the appearance of the calendar days
-- Add event indicators to specific dates
-- Handle day clicks with custom actions
-## Dependencies
-- [CalendarView](https://github.com/kizitonwose/Calendar) by kizitonwose - A highly customizable calendar library for Android based on RecyclerView.
-## Getting Started
-1. Clone the repository.
-2. Open the project in Android Studio.
-3. Add the required dependencies to the `build.gradle (Module: app)` file.
-4. Sync the project with Gradle.
-5. Build and run the app on an Android emulator or device.
-# References
+**A simple month calendar**
 
-[CalendarView Library by kizitonwose](https://github.com/kizitonwose/Calendar).
+## What it is
 
-[Android Developers: Build your first app](https://developer.android.com/training/basics/firstapp).
+An early Android prototype, written in Kotlin, that shows a scrolling month calendar with a marker on days that have events.
 
-[Android RecyclerView Tutorial](https://developer.android.com/develop/ui/views/layout/recyclerview)
-# License
-This project is licensed under the Ebenezer Mensah.
+## The problem it solves
 
-### Author
-Ebenezer Mensah
+A list of dates is hard to read. A month view shows at a glance which days are busy and which are free.
 
-Feel free to use this `README.md` as a template for your project. Customize the sections as necessary to provide an overview of your app, its features, dependencies, and any other relevant information. Remember to update the author section with your name or your team's information.
+## How it works
 
+1. The calendar loads the six months before and after today.
+2. For each day, the app fills in the number and shows a marker if there is an event.
+3. Days from other months are gray, so that the current month stands out.
+4. The events are sample data for now: every fifth day has one.
 
+## What you need
 
+- **Language:** Kotlin
+- **Tools:** Android Studio with Android SDK 33
+- **Library:** the open source Calendar library by Kizito Nwose
+- **Phone:** Android 7.0 or newer, or an emulator
 
+## Build it yourself
 
+1. Clone the repository and open it in Android Studio.
+2. Use one version of the calendar library. The code was written for version 1, and the build file asks for version 2.
+3. Replace the sample rule in `hasEventOnDate` with a real list of events.
+4. Store the events on the phone with Room.
+5. Add a screen that opens when a day is tapped.
+
+## Current status
+
+An unfinished class prototype. The library versions need to be matched before it builds.
+
+---
+
+More of my work: [ebenezermensah.com](https://ebenezermensah.com/projects/)
